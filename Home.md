@@ -16,7 +16,6 @@ smaindata$Voltage <- as.numeric(levels(smaindata$Voltage))[smaindata$Voltage]
 ```
 ### Plot 1
 ```{r, echo=TRUE}
-head(maindata)
 
 hist(smaindata$Global_active_power, main = "Global Active Power", xlab = "Global Active Power (kilowats)", col = "red")
 ```
